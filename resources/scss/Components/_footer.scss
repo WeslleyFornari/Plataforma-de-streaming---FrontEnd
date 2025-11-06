@@ -1,0 +1,53 @@
+footer {
+  margin-top: 70px;
+  @include mq('tablet',min){
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+}
+  width: 100%;
+  height: auto;
+
+  padding: 20px 10px 20px 10px;
+
+  border-top: 1px solid #373737;
+
+  .menu-footer {
+    ul {
+      padding: 0;
+      margin: 0;
+
+      li {
+
+        a {
+          width: fit-content;
+          margin-bottom: 8px;
+
+          color: #fff;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  .logo-dvelopers {
+    font-size: 0.75em;
+    color: #fff;
+
+    cursor: pointer;
+
+    img {
+      height: 15px;
+      width: auto;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

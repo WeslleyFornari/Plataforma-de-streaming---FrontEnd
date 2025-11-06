@@ -1,0 +1,50 @@
+#carrossel-contents {
+  min-height: 250px;
+  padding: 50px 20px 50px 20px;
+
+  h2 {
+    margin-left: 9px;
+
+    color: #fff;
+    font-size: 1.2em;
+  }
+
+  .lista-carrossel {
+    overflow: visible;
+    .slick-slide {
+      transition: transform 0.3s ease;
+      opacity: 1; /* Deixa os itens laterais mais apagados */
+  }
+  
+  .slick-current {
+      opacity: 1; /* Garante o item atual com total visibilidade */
+  }
+
+    .slick-track {
+      display: flex;
+      margin-top: 20px;
+      margin-left:0 !important;
+  }
+  @include mq('phone-wide','max'){
+      .slick-slide{
+        box-sizing: border-box; 
+        // width: 350px !important;
+      }
+    }
+    &:hover {
+      z-index: 9999;
+
+      .slick-list {
+        overflow: visible !important;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 992px) {
+  #carrossel-contents {
+    .lista-carrossel {
+      overflow: hidden !important;
+    }
+  }
+}

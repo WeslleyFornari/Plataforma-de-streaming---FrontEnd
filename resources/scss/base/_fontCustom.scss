@@ -1,0 +1,43 @@
+.input-title {
+  margin-bottom: 8px;
+
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #fff;
+
+  cursor: pointer;
+
+  .conditions {
+    text-decoration: underline;
+
+    cursor: pointer;
+
+    &:hover {
+      color: #FF0000;
+    }
+  }
+}
+
+@mixin font-style($color) {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: $color;
+}
+
+.text-white {
+  @include font-style(#fff);
+}
+
+.text-black {
+  @include font-style(#000);
+}
+
+.text-red {
+  @include font-style(#ff0000);
+
+  &:hover {
+    color: #7A0101;
+  }
+}

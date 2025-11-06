@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  height: 100%;
+  font-family: $font-family;
+}
+
+body {
+  background: #000 !important;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  display: block;
+  text-decoration: none;
+
+  &:hover {
+    transition: 0.2s all linear;
+  }
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+#tudo{
+    min-height: 100%;
+    position: relative;
+    @include mq("tablet-wide", min) {
+        padding-bottom: 200px;
+        // margin-top: -24px;
+    }
+}
+
+.jBox-container {
+  background: rgba(0, 0, 0, 0.75) !important;
+  color: #fff;
+}
+
+.all {
+  position: relative;
+  min-height: 100vh;
+  @include mq('tablet',min){
+  padding-bottom: 300px;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .all {
+    // padding-bottom: 195px;
+  }
+}
+
+.mobile{
+  @include mq('boot-md','min'){
+    display: none;
+  }
+}
+.desktop{
+  @include mq('boot-md','max'){
+    display: none;
+  }
+}

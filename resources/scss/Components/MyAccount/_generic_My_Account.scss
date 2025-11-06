@@ -1,0 +1,10 @@
+.container-my-account{
+    margin-top: 10vh;
+}
+
+@media screen and (max-width: 992px) {
+    .container-my-account{
+        margin-top: 5vh;
+        margin-bottom: 15vh;
+    }
+}

@@ -1,0 +1,83 @@
+.nav-tabs {
+  border: none !important;
+
+  .nav-link {
+    list-style: none;
+    text-decoration: none;
+
+    background-color: transparent !important;
+    border: none !important;
+
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    line-height: 22px !important;
+    color: #fff !important;
+
+    &:hover {
+      background-color: transparent !important;
+      border: none !important;
+      color: #7A0101 !important;
+      transition: 0.3s;
+    }
+
+    &.active {
+      background-color: transparent !important;
+      border: none !important;
+      color: #ff0000 !important;
+      transition: 0.3s;
+    }
+  }
+}
+
+.account-breadcrumb {
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 700;
+  color: #ff0000;
+
+  &.active {
+    color: #ff0000;
+  }
+
+  &.inactive {
+    color: #fff;
+  }
+
+  &:hover {
+    color: #7A0101;
+  }
+}
+
+.account-breadcrumb-icon {
+  font-size: 20px;
+  color: #fff;
+}
+
+.menu-mobile-account{
+  position: relative;
+  &>a{
+    color: #fff;
+  }
+    ul{
+      display: none;
+      position: absolute;
+      top: calc(100% + 10px);
+      z-index: 10;
+      background: #212121;
+      width: 300px;
+      padding: 17px;
+      border-radius: 4px;
+      box-shadow: 2px 2px 4px #ffffff75;
+      li{
+        margin: 5px 0;
+        a{
+          padding: 5px;
+          display: block;
+          color: #fff;
+          text-decoration: none;
+          
+        }
+      }
+  }
+}

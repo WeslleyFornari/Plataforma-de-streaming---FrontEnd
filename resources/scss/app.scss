@@ -1,0 +1,52 @@
+@import '../../public/assets/icomoon/style.css';
+
+// Variables
+@import 'base/variables';
+@import 'base/buttonCustom.scss';
+@import 'base/containerCustom.scss';
+@import 'base/fontCustom.scss';
+@import 'base/inputCustom.scss';
+@import 'base/inputCustomRadio.scss';
+@import 'base/inputPhoneCustom.scss';
+@import 'base/toastCustom.scss';
+@import 'base/mixins';
+@import 'base/reset';
+@import 'base/general';
+@import 'base/typography';
+
+@import 'bootstrap/scss/bootstrap';
+@import 'Components/menu';
+@import 'Components/banners';
+@import 'Components/button';
+@import 'Components/payment';
+@import 'Components/card-video';
+@import 'Components/card-lg';
+@import 'Components/carrossel-contents';
+
+@import 'Components/headers';
+// @import 'Components/Header/header';
+@import 'Components/Dropdowns/UserDropdown/user_Dropdown';
+
+@import 'Components/footer';
+// @import 'Components/Footer/footer';
+
+@import 'Components/Auth/SignIn/signIn';
+@import 'Components/Auth/generic_Auth';
+
+@import 'Components/MyAccount/generic_My_Account';
+@import 'Components/MyAccount/Profile/profile';
+@import 'Components/MyAccount/History/history';
+@import 'Components/MyAccount/Links/links';
+@import 'Components/MyAccount/MyPurchases/mypurchases';
+
+@import 'Components/ProgramDetails/generic_Program_Details';
+@import 'Components/ProgramDetails/BuyProgram/buyProgram';
+@import 'Components/ProgramDetails/BoughtProgram/boughtProgram';
+
+@import 'Components/Modals/generic_Modals.scss';
+
+@import 'Components/Modals/generic_Modals';
+
+@import 'Components/Sidebar/sidebar';
+
+@import 'Components/PodcastDetails/podcastDetails';

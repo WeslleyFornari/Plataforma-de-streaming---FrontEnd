@@ -1,0 +1,174 @@
+#banner {
+  position: relative;
+
+  width: 100%;
+  height: 80vh;
+
+  &:after {
+    content: "";
+    position: absolute;
+  }
+
+  .slick-arrow {
+    position: absolute;
+    top: calc(50% - 5px);
+    z-index: 10;
+
+    background: none;
+    border: none;
+
+    font-size: 2.5em;
+    color: #fff;
+
+    &.slick-custom-prev {
+      left: 25px;
+    }
+
+    &.slick-custom-next {
+      right: 25px;
+    }
+  }
+
+  .item {
+    position: relative;
+
+    width: 100vw;
+    height: 80vh;
+
+    padding: 50px;
+
+    &::after {
+      @include mq('tablet','min'){
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 5;
+
+      width: 100%;
+      height: 100%;
+
+      background: rgba(#000, 50%);
+      }
+    }
+
+    .content {
+      @include mq('tablet','max'){
+        display: none;
+      }
+      position: absolute;
+      bottom: 20px;
+      z-index: 10;
+
+      width: 50vw;
+      padding: 50px;
+
+      display: flex;
+      flex-direction: column;
+
+      color: #fff;
+    }
+
+    img {
+      object-fit: contain;
+      @include mq('tablet','min'){
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      object-fit: cover;
+      }
+    
+
+      width: 100%;
+      height: 80vh;
+
+     
+    }
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 992px) {
+  #banner {
+    height: 55vh;
+
+    .item {
+      width: 100vw;
+      height: 55vh;
+
+      padding: 10px;
+
+      .content {
+        width: 100vw;
+      }
+
+      img {
+        height: 55vh;
+      }
+    }
+
+    .slick-arrow {
+      display: none !important;
+    }
+
+    .slick-dots {
+      display: block !important;
+      li {
+        button {
+          &::before {
+            color: #fff;
+          }
+        }
+  
+        &.slick-active {
+          &::before {
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  #banner {
+    height: fit-content;
+
+    .item {
+      width: 100vw;
+      height: auto;
+
+      padding: 10px;
+
+      .content {
+        width: 100vw;
+        padding: 20px;
+      }
+
+      img {
+         height: auto;
+      }
+    }
+
+    .slick-arrow {
+      display: none !important;
+    }
+
+    .slick-dots {
+      display: block !important;
+      li {
+        button {
+          &::before {
+            color: #fff;
+          }
+        }
+  
+        &.slick-active {
+          &::before {
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}

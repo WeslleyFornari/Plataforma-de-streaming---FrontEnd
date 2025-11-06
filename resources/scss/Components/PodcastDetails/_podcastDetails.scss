@@ -1,0 +1,23 @@
+.all-cards-container {
+  z-index: 10;
+}
+
+.all-cards-title{
+  margin-left: 9px;
+
+  font-size: 1.2em;
+  color: #fff;
+}
+
+@media screen and (min-width: 993px) {
+  .all-cards-container{
+    top: -20vh;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .all-cards-container{
+    top: 0px;
+    margin-top: 20px;
+  }
+}

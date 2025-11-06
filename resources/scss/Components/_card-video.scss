@@ -1,0 +1,212 @@
+
+.card-video {
+  height: 180px;
+  @include mq('phone-wide','min'){
+    max-width: 250px;
+    // height: 130px;
+  }
+
+
+
+  margin: 0 9px;
+
+  background: #000;
+  border-radius: 8px;
+
+  overflow: hidden;
+
+  .cover {
+    position: relative;
+
+    // &:after {
+    //   content: "";
+    //   position: absolute;
+    //   top: 0;
+    //   left: 0;
+    //   z-index: 1;
+
+    //   width: 100%;
+    //   height: 100%;
+
+    //   background: rgba(#000, 0.5);
+    // }
+
+    .intro {
+      position: absolute;
+      bottom: 0;
+      z-index: 2;
+
+      padding: 5px 10px;
+
+      font-size: 0.9em;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+
+      object-fit: cover;
+    }
+  }
+
+  .content {
+   
+      display: none;
+
+    color: #fff;
+
+    .category {
+      font-size: 0.85em;
+    }
+
+    .title {
+      font-weight: bold;
+    }
+
+    .date {
+      display: flex;
+      gap: 10px;
+
+      font-weight: bold;
+      font-size: 16px;
+
+      span {
+        display: inline-block;
+
+        &:last-child {
+          border-left: 1px solid #fff;
+          padding-left: 5px;
+        }
+      }
+    }
+
+    .planos {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      font-size: 14px;
+
+      .icon {
+        width: 25px;
+        height: 25px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: $amarelo;
+        border-radius: 50%;
+
+        font-weight: bold;
+        text-align: center;
+        color: #000;
+        text-shadow: 1px 0 0 BLACK;
+      }
+    }
+  }
+
+  &:hover {
+    @include mq('tablet','min'){
+    position: absolute;
+    z-index: 10;
+    top: -15px;
+    box-shadow: 0 0 19px 5px #3e3e3e;
+    height: fit-content;
+
+    transform: scale(1.2);
+    min-width: 250px;
+    transition: 0.3s ease-in-out all;
+
+    .content {
+      display: block;
+      transform: scale(0.8);
+    }
+
+    .intro {
+      display: none;
+    }
+  }
+  }
+}
+
+// @media screen and (max-width: 992px) {
+//   .card-video {
+//     &:hover {
+//       position: absolute;
+//       top: 0;
+//       z-index: 10;
+//       transform: none;
+
+//       .content {
+//         display: none;
+//       }
+
+//       .intro {
+//         display: block;
+//       }
+//     }
+//   }
+// }
+
+
+.video-container {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+
+/* Força a rotação no modo retrato */
+@media only screen and (orientation: portrait) {
+  .video-container {
+    transform: rotate(90deg);
+    transform-origin: center;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  /* Corrige o tamanho do vídeo para encaixar */
+  video {
+    width: 100vh; /* Adapta a largura */
+        height: 100vw; /* Adapta a altura */
+  }
+
+  .rotate-message {
+    display: none; /* Oculta a mensagem se o vídeo for rotacionado */
+  }
+}
+
+/* Aviso para virar o dispositivo */
+.rotate-message {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #00000053;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  text-align: center;
+  z-index: 9999;
+}
+
+@media only screen and (orientation: landscape) {
+  .video-container{
+    display: flex;
+  }
+  .rotate-message {
+    display: none; /* Oculta a mensagem no modo paisagem */
+  }
+}

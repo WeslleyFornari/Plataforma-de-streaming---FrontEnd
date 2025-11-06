@@ -1,0 +1,16 @@
+.login-with-container {
+  background-color: #101010;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  .signIn-with {
+    width: 30px;
+    aspect-ratio: 1 / 1;
+  }
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    background-color: #303030;
+  }
+}

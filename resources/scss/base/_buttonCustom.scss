@@ -1,0 +1,202 @@
+.green-btn {
+  width: 100%;
+  height: 55px;
+  
+  background-color: #319F43;
+  border: none;
+  border-radius: 8px;
+  
+  text-decoration: none;
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #319F43;
+  }
+}
+
+.red-btn {
+  width: 100%;
+  max-width: 500px;
+  height: 55px;
+  
+  border: none;
+  outline: none;
+  
+  background-color: #FF0000;
+  border-radius: 8px;
+  
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+
+  &:hover,
+  &.active,
+  &.disabled {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #ff0000;
+  }
+}
+
+.grey-btn {
+  width: 100%;
+  height: 55px;
+  
+  background-color: #303030;
+  
+  outline: none;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #fff;
+  text-decoration: none;
+
+  cursor:pointer
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #fff;
+  }
+}
+
+.black-btn {
+  width: 100%;
+  height: 42px;
+  
+  border: none;
+  outline: none;
+  
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #fff;
+  text-decoration: none;
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #fff;
+  }
+}
+
+.yellow-btn {
+  width: 100%;
+  height: 42px;
+  
+  border: none;
+  outline: none;
+  
+  background-color: #FCC204;
+  border: 1px solid #FCC204;
+  border-radius: 8px;
+  
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #000;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #FCC204;
+  }
+}
+
+.delete-account-btn{
+  width: 100%;
+  height: 55px;
+  
+  border: none;
+  outline: none;
+  
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  
+  color: #C63D33;
+  text-decoration: none;
+  
+  &:hover {
+    transition: 0.3s ease-in-out;
+    border: 1px solid #7A0101;
+    color: #7A0101;
+  }
+}
+
+.share-btn {
+  height: 42px;
+  width: min-content;
+  aspect-ratio: 1 / 1;
+
+  background-color: #656565;
+  border: 1px solid #656565;
+  border-radius: 50%;
+
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+
+  &:hover {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #656565;
+  }
+}
+
+.user-btn {
+  width: 100%;
+  max-width: 160px;
+  height: 42px;
+  
+  border: none;
+  outline: none;
+  
+  background-color: #FF0000;
+  border-radius: 8px;
+  
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+
+  outline: none;
+  border: none;
+
+  &:hover,
+  &.active,
+  &.disabled {
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px #ff0000;
+  }
+}
+
+.language-btn {
+  width: 100%;
+  max-width: 42px;
+  height: 42px;
+  
+  background-color: #464646;
+  border-radius: 4px;
+  
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+
+  outline: none;
+  border: none;
+
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 0 10px #464646;
+    transition: 0.3s ease-in-out;
+  }
+}

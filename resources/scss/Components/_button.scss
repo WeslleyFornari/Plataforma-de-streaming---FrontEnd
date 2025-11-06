@@ -1,0 +1,37 @@
+.btn-brand {
+  background: $vermelho;
+  color: #fff;
+
+  &:hover {
+    background: $vermelho;
+    box-shadow: 0 0 10px $vermelho;
+
+    color: #fff;
+  }
+}
+
+.btnAssistir {
+  width: 100%;
+
+  padding: 10px;
+
+  background: $cinza-medio;
+  border: none;
+  border-radius: 4px;
+
+
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+
+  cursor: pointer;
+
+  &:hover {
+    background: $vermelho;
+  }
+}
+
+.error {
+  position: relative;
+}
